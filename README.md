@@ -1,0 +1,2 @@
+# MyWindiowsLarp
+моя конфигурация windows
